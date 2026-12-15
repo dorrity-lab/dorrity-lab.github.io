@@ -152,12 +152,12 @@
 
  -->
 
-<a href="seyda/" class="person-face-card">
+<a href="espinosa/" class="person-face-card">
   <div class="person-face-inner">
-    <img src="../assets/images/people/Cem_Seyda.png" alt="Cem Seyda" class="person-face-photo">
+    <img src="../assets/images/people/Lot_Espinosa.png" alt="Lot Hernández Espinosa" class="person-face-photo">
     <div class="person-face-overlay">
-      <p class="person-face-name">Cem Seyda</p>
-      <p class="person-face-role">Scientific Trainee</p>
+      <p class="person-face-name">Lot Hernández Espinosa</p>
+      <p class="person-face-role">PhD Student</p>
     </div>
   </div>
 </a>
@@ -194,12 +194,12 @@
   </div>
 </a>
 
-<a href="ishibashi/" class="person-face-card">
+<a href="hsing/" class="person-face-card">
   <div class="person-face-inner">
-    <img src="../assets/images/people/Ojiro_Ishibashi.jpeg" alt="Ojiro Ishibashi" class="person-face-photo">
+    <img src="../assets/images/people/Jeni_Hsing.jpeg" alt="Jeni Hsing" class="person-face-photo">
     <div class="person-face-overlay">
-      <p class="person-face-name">Ojiro Ishibashi</p>
-      <p class="person-face-role">Research Intern</p>
+      <p class="person-face-name">Jeni Hsing</p>
+      <p class="person-face-role">PhD Student</p>
     </div>
   </div>
 </a>
