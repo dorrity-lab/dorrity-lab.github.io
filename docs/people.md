@@ -154,7 +154,7 @@
 
 <a href="espinosa/" class="person-face-card">
   <div class="person-face-inner">
-    <img src="../assets/images/people/Lot_Espinosa.png" alt="Lot Hernández Espinosa" class="person-face-photo">
+    <img src="../assets/images/people/Lot_Espinosa.jpg" alt="Lot Hernández Espinosa" class="person-face-photo">
     <div class="person-face-overlay">
       <p class="person-face-name">Lot Hernández Espinosa</p>
       <p class="person-face-role">PhD Student</p>
@@ -196,7 +196,7 @@
 
 <a href="hsing/" class="person-face-card">
   <div class="person-face-inner">
-    <img src="../assets/images/people/Jeni_Hsing.jpeg" alt="Jeni Hsing" class="person-face-photo">
+    <img src="../assets/images/people/Jeni_Hsing.jpg" alt="Jeni Hsing" class="person-face-photo">
     <div class="person-face-overlay">
       <p class="person-face-name">Jeni Hsing</p>
       <p class="person-face-role">PhD Student</p>
