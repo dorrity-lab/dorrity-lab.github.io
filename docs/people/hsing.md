@@ -1,7 +1,7 @@
 <div class="person-profile">
 
 <div class="person-profile-header">
-  <img src="../../assets/images/people/Jeni_Hsing.jpeg" alt="Jeni Hsing" class="person-profile-photo">
+  <img src="../../assets/images/people/Jeni_Hsing.jpg" alt="Jeni Hsing" class="person-profile-photo">
   <div class="person-profile-header-text">
     <h1>Jeni Hsing</h1>
     <p class="person-profile-role">PhD Student</p>
