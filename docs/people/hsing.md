@@ -16,6 +16,8 @@
 
 <div class="person-profile-content">
 
+Exploring the connection between the unfolded protein response and development in zebrafish. Can also be found reading (fiction enthusiast), baking, and petting every cat I see.
+
 </div>
 
 </div>

@@ -16,6 +16,8 @@
 
 <div class="person-profile-content">
 
+Studying the relationship between translation errors, protein turnover and developmental tempo. Outside the lab, he enjoys reading, cooking and exploring the city.
+
 </div>
 
 </div>
