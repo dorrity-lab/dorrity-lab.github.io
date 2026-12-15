@@ -234,6 +234,8 @@ We are always looking for talented and motivated researchers to join the lab.
 **Marie Becker** — Intern -> now @ETH-Zürich<br>
 **Aishwarya Girish** — Intern -> now @Uni Heidelberg<br>
 **Augustin Auvergne** — Intern -> now @Sanofi<br>
+**Cem Seyda** — Intern -> now @Georg-August-Universität Göttingen<br>
+**Ojiro Ishibashi** — Intern -> now @Vienna Biocenter<br>
 **Marjane Habibi** — Intern<br>
 **Deep Patel** — Intern<br>
 **Karishma Behera** — Intern
